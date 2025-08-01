@@ -65,8 +65,14 @@ void Error_Handler(void);
 #define In_Corriente_GPIO_Port GPIOA
 #define In_Set_Point_Pin GPIO_PIN_3
 #define In_Set_Point_GPIO_Port GPIOA
-#define LED_Pin GPIO_PIN_4
-#define LED_GPIO_Port GPIOA
+#define Out_Giro_Horario_Pin GPIO_PIN_4
+#define Out_Giro_Horario_GPIO_Port GPIOA
+#define Out_Giro_Antihorario_Pin GPIO_PIN_5
+#define Out_Giro_Antihorario_GPIO_Port GPIOA
+#define Out_Motor_Giro_Antihorario_Pin GPIO_PIN_6
+#define Out_Motor_Giro_Antihorario_GPIO_Port GPIOA
+#define Out_Motor_Giro_Horario_Pin GPIO_PIN_7
+#define Out_Motor_Giro_Horario_GPIO_Port GPIOA
 #define In_Posicion_Pin GPIO_PIN_1
 #define In_Posicion_GPIO_Port GPIOB
 
